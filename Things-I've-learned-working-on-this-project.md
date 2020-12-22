@@ -1,5 +1,5 @@
 * How to use SimPy.
-* General OOP principles.
+* When to make something a class (looking at you `Lot()`).
 * Refactoring to make a program leaner.
-* Set class variables dynamically with setattr().
+* How to set class variables dynamically with setattr().
 * How and when to use generators.
